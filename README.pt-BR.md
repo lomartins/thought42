@@ -1,7 +1,7 @@
 <p align="center"><a href="README.md">English</a> | <b>Português (Brasil)</b></p>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="thought42: um computador dourado no alto de uma pirâmide de degraus mostra 42 para uma multidão. Ache a pergunta real. Depois mereça a resposta." width="100%">
+  <img src="assets/banner.svg" alt="thought42: o Deep Thought, um computador dourado de cabeça inclinada apoiada em hastes, mostra 42 do alto de uma pirâmide de degraus para uma multidão. Ache a pergunta real. Depois mereça a resposta." width="100%">
 </p>
 
 <p align="center">
@@ -218,7 +218,7 @@ Sim. Ele responde no idioma em que você perguntou e busca em outros idiomas qua
 Pode. `citecheck.py`, `ledger.py` e `t42-run.sh` são independentes e cada um tem seu `--help`.
 
 **Por que "42"?**
-Porque uma resposta perfeita para uma pergunta desconhecida não vale nada. O logo é o próprio Deep Thought, com o queixo apoiado nas mãos e a tela ainda mostrando a resposta famosa, e o trabalho inteiro da skill é a parte que a história pulou: a pergunta.
+Porque uma resposta perfeita para uma pergunta desconhecida não vale nada. O logo é o próprio Deep Thought, curvado sob a cabeça pesada e inclinada, com a tela ainda mostrando a resposta famosa, e o trabalho inteiro da skill é a parte que a história pulou: a pergunta.
 
 **Isso é oficial?**
 Não. O thought42 é uma homenagem não oficial a *O Guia do Mochileiro das Galáxias*, de Douglas Adams, e não tem ligação com o espólio de Adams nem com qualquer detentor de direitos. A arte é original.

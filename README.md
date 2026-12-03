@@ -1,7 +1,7 @@
 <p align="center"><b>English</b> | <a href="README.pt-BR.md">Português (Brasil)</a></p>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="thought42: a golden computer on a stepped dais shows 42 to a waiting crowd. Find the real question. Then earn the answer." width="100%">
+  <img src="assets/banner.svg" alt="thought42: Deep Thought, a golden computer with a tilted head propped on struts, shows 42 from a stepped dais to a waiting crowd. Find the real question. Then earn the answer." width="100%">
 </p>
 
 <p align="center">
@@ -212,7 +212,7 @@ Yes. It answers in the language you asked in, and searches in other languages wh
 Yes. `citecheck.py`, `ledger.py` and `t42-run.sh` are standalone and have their own `--help`.
 
 **Why "42"?**
-Because a perfect answer to an unknown question is worthless. The logo is Deep Thought itself, chin in its hands, its screen still showing the famous answer, and the skill's whole job is the part the story skipped: the question.
+Because a perfect answer to an unknown question is worthless. The logo is Deep Thought itself, hunched under its heavy tilted head, its screen still showing the famous answer, and the skill's whole job is the part the story skipped: the question.
 
 **Is this official?**
 No. thought42 is an unofficial homage to Douglas Adams' *The Hitchhiker's Guide to the Galaxy*, not affiliated with the Adams estate or any rights holder. The art is original.
