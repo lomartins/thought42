@@ -1,5 +1,7 @@
+<p align="center"><b>English</b> | <a href="README.pt-BR.md">Português (Brasil)</a></p>
+
 <p align="center">
-  <img src="assets/banner.svg" alt="thought42: find the real question, earn the answer" width="100%">
+  <img src="assets/banner.svg" alt="thought42: a golden computer on a stepped dais shows 42 to a waiting crowd. Find the real question. Then earn the answer." width="100%">
 </p>
 
 <p align="center">
@@ -8,19 +10,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lomartins/thought42/stargazers"><img src="https://img.shields.io/github/stars/lomartins/thought42?style=flat&logo=github&label=stars&color=FBBF24" alt="GitHub stars"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/lomartins/thought42?color=4A44A0" alt="MIT license"></a>
+  <a href="https://github.com/lomartins/thought42/stargazers"><img src="https://img.shields.io/github/stars/lomartins/thought42?style=flat&logo=github&label=stars&color=E3AE3F" alt="GitHub stars"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/lomartins/thought42?color=173F78" alt="MIT license"></a>
   <a href="https://github.com/lomartins/thought42/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/lomartins/thought42/ci.yml?branch=main&label=CI" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/Agent%20Skills-SKILL.md-1E1A4D" alt="Agent Skills format">
+  <img src="https://img.shields.io/badge/Agent%20Skills-SKILL.md-16132A" alt="Agent Skills format">
 </p>
 
 ---
 
-In *The Hitchhiker's Guide to the Galaxy*, a giant computer thinks for ages and replies "42". Nobody could use the answer, because nobody knew the question.
+In *The Hitchhiker's Guide to the Galaxy*, a giant computer called Deep Thought works for 7.5 million years and answers "42". Nobody can use it, because nobody knew the question.
 
 Coding agents have the opposite problem. They answer in seconds, from training data that is months old, with sources they never opened.
 
-**thought42** is one skill that changes the habit. Before your agent answers anything worth researching, it:
+**thought42** fixes both halves: find the real question, then earn the answer and show where it came from. Before your agent answers anything worth researching, it:
 
 1. works out the **real question** behind the one you typed,
 2. splits it into **sub-questions** and goes looking for **primary sources** (data, docs, papers, code, products),
@@ -210,7 +212,10 @@ Yes. It answers in the language you asked in, and searches in other languages wh
 Yes. `citecheck.py`, `ledger.py` and `t42-run.sh` are standalone and have their own `--help`.
 
 **Why "42"?**
-Because a perfect answer to an unknown question is worthless. The skill is a small homage to Douglas Adams. It is not affiliated with or endorsed by the Adams estate or any publisher.
+Because a perfect answer to an unknown question is worthless. The logo is Deep Thought's screen with its famous answer, and the skill's whole job is the part the story skipped: the question.
+
+**Is this official?**
+No. thought42 is an unofficial homage to Douglas Adams' *The Hitchhiker's Guide to the Galaxy*, not affiliated with the Adams estate or any rights holder. The art is original.
 
 ## Contributing
 
@@ -232,6 +237,9 @@ python3 -m unittest discover -s tests && bash tests/test_runner.sh
 If thought42 saved you from one confident wrong answer, **[give it a star](https://github.com/lomartins/thought42/stargazers)**. It helps other people find it.
 
 <p align="center">
-  <img src="assets/mark.svg" width="40" alt=""><br>
-  <sub>MIT licensed. Made by <a href="https://github.com/lomartins">Luisa Martins</a>. Not affiliated with Douglas Adams or his publishers.</sub>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img src="assets/logo-light.svg" height="40" alt="thought42">
+  </picture><br>
+  <sub>MIT licensed. Made by <a href="https://github.com/lomartins">Luisa Martins</a>. An unofficial homage to Douglas Adams, not affiliated with his estate or any rights holder.</sub>
 </p>

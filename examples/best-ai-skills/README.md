@@ -1,3 +1,5 @@
+<p align="center"><b>English</b> | <a href="README.pt-BR.md">Português (Brasil)</a></p>
+
 # Example: "What are the best skills to learn for the coming years with AI?"
 
 A real, unedited run of thought42. Nothing here was written or tidied by hand except this README.
