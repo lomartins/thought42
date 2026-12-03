@@ -1,6 +1,6 @@
 ---
 name: thought42
-description: Use before answering any question worth researching. A deep-research mindset and pipeline. Find the real question, split it into sub-questions, gather primary sources (data, official docs, papers, job and usage data, product teardowns, reverse engineering) plus contrarian views, cross-check claims and numbers, stop on an explicit sufficiency rule, then answer first with confidence levels and citations. Use for "what is the best...", "should I...", "how does X work", comparisons, trends, forecasts, market and product analysis, and any request to research, investigate, compare or verify. Scales from a single session to multi-hour resumable runs.
+description: Use before answering any question worth researching, instead of answering from memory. That includes open questions about the best skills, tools, careers, stacks or choices for the coming years, and anything that depends on current facts. A deep-research mindset and pipeline. Find the real question, split it into sub-questions, gather primary sources (data, official docs, papers, job and usage data, product teardowns, reverse engineering) plus contrarian views, cross-check claims and numbers, stop on an explicit sufficiency rule, then answer first with confidence levels and citations. Use for "what is the best...", "should I...", "how does X work", comparisons, trends, forecasts, market and product analysis, and any request to research, investigate, compare or verify. Scales from a single session to multi-hour resumable runs.
 license: MIT
 metadata:
   version: "1.0.0"
@@ -61,7 +61,8 @@ Write 3 to 8 sub-questions. For each, note the evidence that would settle it and
 
 ### 3. Gather wide, then deep
 - **Wide:** several phrasings per sub-question, several source types, and at least one non-English or regional query when geography matters. Run independent searches in parallel.
-- **Deep:** open and read the primary pages; do not cite search snippets as if you read the page. If you only saw a snippet, label it `[snippet]`.
+- **Deep:** open and read the primary pages; do not cite search snippets as if you read the page. If you only saw a snippet, label it `[snippet]`. Snippets do not count toward the source floor; in Standard mode at least 15 of the sources must be pages you opened.
+- **Have a page reader before you start.** Search alone is not enough. Use your fetch or browse tool; if your agent loads tools on demand (for example Claude Code's tool search), load the fetch tool too, not only search. With no fetch tool but a shell, read pages with `curl -sL --max-time 20 <url>`.
 - Register each source when you read it, with a grade (A primary, B reputable secondary, C opinion or aggregate). See `references/sources.md` for the ladder, routes per source type, and how to get past blocked pages.
 - For "how does it work" questions, go to the thing itself: docs, source code, a run, a capture, reverse engineering of observable behavior. See `references/teardown-and-reverse-engineering.md`.
 
