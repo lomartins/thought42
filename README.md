@@ -80,7 +80,7 @@ Codex, Cursor, OpenCode and Gemini CLI all read `~/.agents/skills`. For Claude C
 
 </details>
 
-The scripts need only Python 3.9+ and bash. No API keys, no server, no extra packages.
+The scripts need only Python 3.10+ and bash. No API keys, no server, no extra packages.
 
 ## Quick start
 
