@@ -1,7 +1,7 @@
 <p align="center"><a href="README.md">English</a> | <b>Português (Brasil)</b></p>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="thought42: o Deep Thought, um computador dourado de cabeça inclinada apoiada em duas hastes e um braço dobrado, mostra 42 do alto de uma pirâmide de degraus para uma multidão. Ache a pergunta real. Depois mereça a resposta." width="100%">
+  <img src="assets/banner.svg" alt="thought42: o Deep Thought, um computador dourado de cabeça inclinada apoiada em duas hastes e num braço dobrado com o punho fechado, mostra 42 do alto de uma pirâmide de degraus para uma multidão. Ache a pergunta real. Depois mereça a resposta." width="100%">
 </p>
 
 <p align="center">
