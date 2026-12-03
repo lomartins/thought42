@@ -1,0 +1,20 @@
+{
+  "name": "thought42",
+  "version": "1.0.0",
+  "description": "Research before answering. A deep-research skill for coding agents: find the real question, gather primary sources, stop on a sufficiency rule, answer first with confidence and citations.",
+  "author": {
+    "name": "Luisa Martins",
+    "url": "https://github.com/lomartins"
+  },
+  "homepage": "https://github.com/lomartins/thought42",
+  "repository": "https://github.com/lomartins/thought42",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "deep-research",
+    "citations",
+    "fact-checking",
+    "agent-skills",
+    "claude-code"
+  ]
+}

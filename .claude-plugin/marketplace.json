@@ -1,0 +1,36 @@
+{
+  "name": "thought42",
+  "owner": {
+    "name": "Luisa Martins",
+    "url": "https://github.com/lomartins"
+  },
+  "metadata": {
+    "description": "thought42: the research skill that finds the real question before it answers."
+  },
+  "plugins": [
+    {
+      "name": "thought42",
+      "source": "./skills",
+      "strict": false,
+      "skills": [
+        "./thought42"
+      ],
+      "description": "Research before answering. A deep-research skill for coding agents: find the real question, gather primary sources, stop on a sufficiency rule, answer first with confidence and citations.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Luisa Martins",
+        "url": "https://github.com/lomartins"
+      },
+      "homepage": "https://github.com/lomartins/thought42",
+      "repository": "https://github.com/lomartins/thought42",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "research",
+        "deep-research",
+        "citations",
+        "agent-skills"
+      ]
+    }
+  ]
+}
