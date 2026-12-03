@@ -1,7 +1,7 @@
 <p align="center"><b>English</b> | <a href="README.pt-BR.md">Português (Brasil)</a></p>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="thought42: Deep Thought, a golden computer with a tilted head propped on two struts and a bent arm ending in a fist, shows 42 from a stepped dais to a waiting crowd. Find the real question. Then earn the answer." width="100%">
+  <img src="assets/banner.svg" alt="thought42: Deep Thought, a golden computer with a tilted head held at its lower corners by two hooked struts, with a bent arm pressing up under it, shows 42 from a stepped dais to a waiting crowd. Find the real question. Then earn the answer." width="100%">
 </p>
 
 <p align="center">
