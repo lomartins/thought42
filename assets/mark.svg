@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="thought42"><g transform="translate(0,0) scale(1.0)">
-  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.5" fill="#12102A" stroke="#4A44A0" stroke-width="1.5"/>
-  <circle cx="28" cy="28" r="15.5" fill="none" stroke="#F5F3FF" stroke-width="7"/>
-  <path d="M39.5 39.5 L51 51" stroke="#FBBF24" stroke-width="7.5" stroke-linecap="round"/>
-  <path d="M4.752 -6.345 4.617 -11.879999999999999H7.317Q8.424 -11.879999999999999 9.072 -12.433499999999999Q9.72 -12.987 9.72 -13.905Q9.72 -14.85 9.0585 -15.39Q8.397 -15.93 7.29 -15.93H2.835V-19.71H7.02Q9.099 -19.71 10.611 -18.994500000000002Q12.123 -18.279 12.9465 -16.983Q13.77 -15.687 13.77 -13.905Q13.77 -12.204 13.068 -10.935Q12.366 -9.666 11.097 -8.9505Q9.828 -8.235 8.127 -8.235V-6.345ZM6.048 0.135Q5.13 0.135 4.576499999999999 -0.3915Q4.023 -0.918 4.023 -1.755Q4.023 -2.6189999999999998 4.576499999999999 -3.1319999999999997Q5.13 -3.645 6.048 -3.645H6.858Q7.776 -3.645 8.3295 -3.1319999999999997Q8.883 -2.6189999999999998 8.883 -1.755Q8.883 -0.891 8.3295 -0.378Q7.776 0.135 6.8309999999999995 0.135Z" fill="#FBBF24" transform="translate(19.90,37.5)"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="thought42">
+<defs><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#F7D774"/><stop offset="0.55" stop-color="#E3AE3F"/><stop offset="1" stop-color="#B98126"/></linearGradient></defs>
+<g transform="scale(4)"><rect x="4" y="15" width="8" height="1" fill="#6E4A12"/><rect x="6" y="14" width="4" height="1" fill="#B98126"/><rect x="0" y="1" width="16" height="13" rx="2.5" fill="#6E4A12"/><rect x="1" y="2" width="14" height="11" rx="1.6" fill="url(#gold)"/><rect x="2" y="3" width="12" height="9" rx="0.8" fill="#16132A"/><path d="M3 4h1v1h-1zM6 4h1v1h-1zM3 5h1v1h-1zM6 5h1v1h-1zM3 6h1v1h-1zM6 6h1v1h-1zM3 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM6 8h1v1h-1zM6 9h1v1h-1zM6 10h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM9 5h1v1h-1zM12 5h1v1h-1zM12 6h1v1h-1zM11 7h1v1h-1zM10 8h1v1h-1zM9 9h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1z" fill="#FFD95E"/><rect x="2" y="3" width="12" height="1" fill="#ffffff" opacity="0.06"/></g>
+</svg>
